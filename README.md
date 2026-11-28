@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0041-first-missing-positive](https://github.com/amangodara2314/DSA/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/amangodara2314/DSA/tree/master/0042-trapping-rain-water) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/amangodara2314/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0229-majority-element-ii](https://github.com/amangodara2314/DSA/tree/master/0229-majority-element-ii) |
 | [0485-max-consecutive-ones](https://github.com/amangodara2314/DSA/tree/master/0485-max-consecutive-ones) |
 | [0706-design-hashmap](https://github.com/amangodara2314/DSA/tree/master/0706-design-hashmap) |
@@ -15,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/amangodara2314/DSA/tree/master/0042-trapping-rain-water) |
 | [0125-valid-palindrome](https://github.com/amangodara2314/DSA/tree/master/0125-valid-palindrome) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/amangodara2314/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/amangodara2314/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 ## String
 |  |
@@ -80,4 +82,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0706-design-hashmap](https://github.com/amangodara2314/DSA/tree/master/0706-design-hashmap) |
+## Binary Search
+|  |
+| ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/amangodara2314/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 <!---LeetCode Topics End-->
