@@ -4,28 +4,20 @@
  * @return {number}
  */
 var minSubArrayLen = function(target, nums) {
-    let result = Infinity
-    let sum = 0
-    let low = 0 
-    let high = 0
+    let result = Infinity;
+    let sum = 0;
+    let low = 0;
 
-    sum += nums[low]
+    for (let high = 0; high < nums.length; high++) {
+        sum += nums[high];
 
-    while(high < nums.length && low < nums.length){
-        if(sum == target){
-            result = Math.min((high-low)+1, result)
-            sum -= nums[low++] 
-            sum += nums[++high]
-            continue
-        }
-         if(sum > target){
-            result = Math.min((high-low)+1, result)
-            sum -= nums[low++]
-            if(high === low) continue
-        }else{
-            sum += nums[++high]
+        while (sum >= target) {
+            result = Math.min(result, high - low + 1);
+
+            sum -= nums[low];
+            low++;
         }
     }
 
-    return result === Infinity ? 0 : result
+    return result === Infinity ? 0 : result;
 };
