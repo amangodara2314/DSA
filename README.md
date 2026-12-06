@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/amangodara2314/DSA/tree/master/0229-majority-element-ii) |
 | [0485-max-consecutive-ones](https://github.com/amangodara2314/DSA/tree/master/0485-max-consecutive-ones) |
 | [0706-design-hashmap](https://github.com/amangodara2314/DSA/tree/master/0706-design-hashmap) |
+| [0904-fruit-into-baskets](https://github.com/amangodara2314/DSA/tree/master/0904-fruit-into-baskets) |
 | [0977-squares-of-a-sorted-array](https://github.com/amangodara2314/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/amangodara2314/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Two Pointers
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/amangodara2314/DSA/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/amangodara2314/DSA/tree/master/0229-majority-element-ii) |
 | [0706-design-hashmap](https://github.com/amangodara2314/DSA/tree/master/0706-design-hashmap) |
+| [0904-fruit-into-baskets](https://github.com/amangodara2314/DSA/tree/master/0904-fruit-into-baskets) |
 ## Math
 |  |
 | ------- |
@@ -115,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/amangodara2314/DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0904-fruit-into-baskets](https://github.com/amangodara2314/DSA/tree/master/0904-fruit-into-baskets) |
 ## Prefix Sum
 |  |
 | ------- |
