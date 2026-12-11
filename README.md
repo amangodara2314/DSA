@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/amangodara2314/DSA/tree/master/0013-roman-to-integer) |
 | [0125-valid-palindrome](https://github.com/amangodara2314/DSA/tree/master/0125-valid-palindrome) |
 | [0205-isomorphic-strings](https://github.com/amangodara2314/DSA/tree/master/0205-isomorphic-strings) |
+| [0424-longest-repeating-character-replacement](https://github.com/amangodara2314/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0796-rotate-string](https://github.com/amangodara2314/DSA/tree/master/0796-rotate-string) |
 | [1957-delete-characters-to-make-fancy-string](https://github.com/amangodara2314/DSA/tree/master/1957-delete-characters-to-make-fancy-string) |
 ## Simulation
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/amangodara2314/DSA/tree/master/0041-first-missing-positive) |
 | [0205-isomorphic-strings](https://github.com/amangodara2314/DSA/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/amangodara2314/DSA/tree/master/0229-majority-element-ii) |
+| [0424-longest-repeating-character-replacement](https://github.com/amangodara2314/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0706-design-hashmap](https://github.com/amangodara2314/DSA/tree/master/0706-design-hashmap) |
 | [0904-fruit-into-baskets](https://github.com/amangodara2314/DSA/tree/master/0904-fruit-into-baskets) |
 ## Math
@@ -120,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/amangodara2314/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/amangodara2314/DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0424-longest-repeating-character-replacement](https://github.com/amangodara2314/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/amangodara2314/DSA/tree/master/0904-fruit-into-baskets) |
 ## Prefix Sum
 |  |
