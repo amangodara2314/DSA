@@ -7,22 +7,23 @@ var longestOnes = function(nums, k) {
     if(nums.length === k) return k
     let result = 0
     let low = 0
-    let map = new Map()
+    let zeros = 0
+    let ones = 0
 
     for(let high = 0; high < nums.length; high++){
-        map.set(nums[high],(map.get(nums[high]) ?? 0) + 1)
-        let windowLength = high - low + 1
-        let zeroFreq = map.get(0) ?? 0
-
-        while(zeroFreq > k){
-            map.set(nums[low],(map.get(nums[low]) ?? 0) - 1)
-            if(map.get(nums[low]) <= 0) map.delete(nums[low])
-            zeroFreq = map.get(0) ?? 0
-            low++
-            windowLength = high - low + 1
+        if(nums[high] === 1){
+            ones++
+        }else{
+            zeros++
         }
 
-        result = Math.max(windowLength, result)
+        if(zeros > k){
+            if(nums[low] === 1) ones--
+            else zeros--
+            low++
+        }
+
+        result = Math.max(high - low + 1, result)
     }
 
     return result
