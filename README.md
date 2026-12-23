@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/amangodara2314/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/amangodara2314/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/amangodara2314/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0202-happy-number](https://github.com/amangodara2314/DSA/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/amangodara2314/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/amangodara2314/DSA/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0844-backspace-string-compare](https://github.com/amangodara2314/DSA/tree/master/0844-backspace-string-compare) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/amangodara2314/DSA/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/amangodara2314/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/amangodara2314/DSA/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/amangodara2314/DSA/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/amangodara2314/DSA/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/amangodara2314/DSA/tree/master/0229-majority-element-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/amangodara2314/DSA/tree/master/0424-longest-repeating-character-replacement) |
@@ -77,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/amangodara2314/DSA/tree/master/0013-roman-to-integer) |
+| [0202-happy-number](https://github.com/amangodara2314/DSA/tree/master/0202-happy-number) |
 ## String Matching
 |  |
 | ------- |
@@ -167,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/amangodara2314/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/amangodara2314/DSA/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/amangodara2314/DSA/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/amangodara2314/DSA/tree/master/0287-find-the-duplicate-number) |
 ## Bit Manipulation
 |  |
