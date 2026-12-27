@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/amangodara2314/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0041-first-missing-positive](https://github.com/amangodara2314/DSA/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/amangodara2314/DSA/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/amangodara2314/DSA/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/amangodara2314/DSA/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/amangodara2314/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/amangodara2314/DSA/tree/master/0209-minimum-size-subarray-sum) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/amangodara2314/DSA/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/amangodara2314/DSA/tree/master/0053-maximum-subarray) |
 ## Stack
 |  |
 | ------- |
@@ -184,4 +186,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/amangodara2314/DSA/tree/master/0581-shortest-unsorted-continuous-subarray) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/amangodara2314/DSA/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
